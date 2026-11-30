@@ -2,8 +2,8 @@
 theme: What happens to the backup a user already holds when keys move to post-quantum signatures?
 status: active
 first_seen: 2026-09-28
-last_seen: 2026-11-23
-weeks: 4
+last_seen: 2026-11-30
+weeks: 5
 ---
 **Thesis so far:** Post-quantum migration proposals keep treating the seed a user already holds as the thing that carries over, now as the proof of ownership for accounts frozen after ECDSA retires, which makes the old backup more important, not less.
 
@@ -13,6 +13,8 @@ weeks: 4
 - 2026-11-16 · 🟡 · Draft ERC-8499 derives hash-based SLH-DSA keys from an existing BIP-39 phrase. https://github.com/ethereum/ERCs/pull/2172
 - 2026-11-23 · 🟡 · arXiv preprint makes a zero-knowledge proof of the BIP-39 seed the credential that corrects an enrollment or recovers a frozen Ethereum account after ECDSA retires. https://arxiv.org/abs/2611.25663
 - 2026-11-23 · 🟡 · Blockstream proposes switch commitments for Liquid: "Users have nothing to do today, and no coins get burned." https://blog.blockstream.com/switch-commitments-a-quantum-remedy-for-ct
+- 2026-11-30 · 🟡 · Ethereum Foundation PQAI #0 advocates hash-based signatures to replace elliptic curves and expects "Wallets give users a straightforward way to move to hash-based signatures". https://blog.ethereum.org/2026/11/23/pqai-0
+- 2026-11-30 · 🟡 · Benchmark models 79–229% larger ledgers with Falcon-512 and flags Bitcoin and Solana size limits, a cost that shapes which post-quantum keys wallets can offer. https://arxiv.org/abs/2611.34229
 
 ## Counter-evidence
 - A commit in the ERC-8499 PR notes that "a shared phrase is only as safe as the weakest wallet that held it", so reusing the phrase also carries over any past exposure of it.

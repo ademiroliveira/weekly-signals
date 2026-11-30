@@ -17,6 +17,9 @@ If nothing fits, the wallet-ux agent may propose `new: <slug> — <one-line defi
 | `third-party-verdict-attestation` | A pre-signing check is run by independent bonded third parties, and the user sees their combined verdict or attestation in place of a wallet-authored warning, optionally gating execution. | 2026-10-26 Safe Safenet |
 | `delayed-guardrail-loosening` | Onchain limits that signers cannot override by collecting more approvals, where removing or loosening a limit requires a time delay. | 2026-11-02 Safe Policy Engine |
 | `access-signing-separation` | The app login and its roles control visibility and drafting only; signing authority stays with onchain keys and threshold, and the interface says so explicitly. | 2026-11-23 Safe Pro Workspace |
+| `shared-address-labels` | Recipient and signer names come from a team-wide address book whose additions are role-gated and logged, so one person's labelling decision is what every member sees. | 2026-11-30 Safe Pro address book |
+| `recipient-familiarity-warning` | Before funds are sent or an address is saved, the wallet checks it against the user's own history or address book and warns when it is new or looks like a known address. | 2026-11-30 catch-up: Trezor Suite v26.11.2, Safe web-v1.105.0 |
+| `approval-terms-disclosure` | Token-approval and permit signing screens show the token, spender, amount and expiry before the user signs. | 2026-11-30 catch-up: MetaMask Mobile v8.21.0 Permit2 |
 
 ## Older free-text values
 
