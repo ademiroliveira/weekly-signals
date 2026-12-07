@@ -20,6 +20,7 @@ If nothing fits, the wallet-ux agent may propose `new: <slug> — <one-line defi
 | `shared-address-labels` | Recipient and signer names come from a team-wide address book whose additions are role-gated and logged, so one person's labelling decision is what every member sees. | 2026-11-30 Safe Pro address book |
 | `recipient-familiarity-warning` | Before funds are sent or an address is saved, the wallet checks it against the user's own history or address book and warns when it is new or looks like a known address. | 2026-11-30 catch-up: Trezor Suite v26.11.2, Safe web-v1.105.0 |
 | `approval-terms-disclosure` | Token-approval and permit signing screens show the token, spender, amount and expiry before the user signs. | 2026-11-30 catch-up: MetaMask Mobile v8.21.0 Permit2 |
+| `cross-account-signing-queue` | One list across a team's accounts and networks shows every pending multisig transaction with its threshold progress, nonce order and blocked or conflicting status, and starts signing in the right account. | 2026-12-07 Safe Pro Workspace Transactions tab |
 
 ## Older free-text values
 

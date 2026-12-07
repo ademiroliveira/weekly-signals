@@ -2,8 +2,8 @@
 theme: What happens to the backup a user already holds when keys move to post-quantum signatures?
 status: active
 first_seen: 2026-09-28
-last_seen: 2026-11-30
-weeks: 5
+last_seen: 2026-12-07
+weeks: 6
 ---
 **Thesis so far:** Post-quantum migration proposals keep treating the seed a user already holds as the thing that carries over, now as the proof of ownership for accounts frozen after ECDSA retires, which makes the old backup more important, not less.
 
@@ -15,10 +15,16 @@ weeks: 5
 - 2026-11-23 · 🟡 · Blockstream proposes switch commitments for Liquid: "Users have nothing to do today, and no coins get burned." https://blog.blockstream.com/switch-commitments-a-quantum-remedy-for-ct
 - 2026-11-30 · 🟡 · Ethereum Foundation PQAI #0 advocates hash-based signatures to replace elliptic curves and expects "Wallets give users a straightforward way to move to hash-based signatures". https://blog.ethereum.org/2026/11/23/pqai-0
 - 2026-11-30 · 🟡 · Benchmark models 79–229% larger ledgers with Falcon-512 and flags Bitcoin and Solana size limits, a cost that shapes which post-quantum keys wallets can offer. https://arxiv.org/abs/2611.34229
+- 2026-12-07 · 🟡 · Nine Bitcoin developers make post-quantum signatures their "top priority" and intend to draft proposals, including "at least one new output type", by the end of January 2027 (Optech #434). https://bitcoinops.org/en/newsletters/2026/12/04/
+- 2026-12-07 · 🟡 · Draft ERC Post-Quantum Recovery Registry lets an account commit a post-quantum key ahead of time that "a later break of the key cannot replace, append to or revoke", after EIP-8425 removed pre-freeze recovery commitments. https://github.com/ethereum/ERCs/pull/2313
+- 2026-12-07 · 🟡 · Ledger says post-quantum algorithms will reach its devices by OS update, with current secure elements lacking a post-quantum accelerator. https://www.ledger.com/blog-preparing-post-quantum-cryptography
+- 2026-12-07 · 🟡 · Preprint argues custodians can migrate all client assets together, while public blockchains depend on millions of individual users. https://arxiv.org/abs/2612.02245
 
 ## Counter-evidence
 - A commit in the ERC-8499 PR notes that "a shared phrase is only as safe as the weakest wallet that held it", so reusing the phrase also carries over any past exposure of it.
 - Side-channel papers on post-quantum schemes (2026-10-19 SQIsign and VOLE-in-the-Head; 2026-11-16 HIT on ML-KEM/ML-DSA) show the new keys bring their own device-level risks. https://eprint.iacr.org/2026/2865
+
+- Ledger tells users they need not move funds or replace devices today, and the Bitcoin statement says its signers know of no concrete attack, so the pressure on the existing backup is still prospective.
 
 ## Open question
 Will a wallet ship post-quantum keys derived from the existing phrase, and what will it tell the user about that link?

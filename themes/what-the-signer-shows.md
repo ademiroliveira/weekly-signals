@@ -2,8 +2,8 @@
 theme: Can the user tell what, and to whom, they are approving?
 status: emerging
 first_seen: 2026-10-07
-last_seen: 2026-11-30
-weeks: 4
+last_seen: 2026-12-07
+weeks: 5
 ---
 **Thesis so far:** Wallets are closing the gap between what is signed and what is shown one flow at a time (permits, nested calls, multi-instruction transactions, new recipients), and the better ones refuse to show a partial readable view, falling back to an explicit warning instead.
 
@@ -14,6 +14,8 @@ weeks: 4
 - 2026-11-30 · 🔴 · Catch-up: MetaMask Mobile v8.21.0 shows Permit2 approval token, spender, amount and expiration; MetaMask extension v13.56.0 restores missing warnings for malicious nested transactions. https://github.com/MetaMask/metamask-mobile/releases/tag/v8.21.0
 - 2026-11-30 · 🔴 · Catch-up: Trezor Suite v26.11.2 warns before sending to a never-used address; Safe web-v1.105.0 warns about look-alike addresses. https://github.com/trezor/trezor-suite/releases/tag/v26.11.2
 - 2026-11-30 · 🔴 · Safe Pro address book makes recipient names a shared, admin-gated list. https://safe.global/blog/organize-your-team-s-contacts-with-the-safe-pro-address-book
+- 2026-11-23 · 🟡 · Two preprints from one team find that what a wallet signs for an AI agent's stablecoin payment can allow transfers the buyer's mandate does not. https://arxiv.org/abs/2611.24989
+- 2026-12-07 · 🟡 · Update: the same team's SoK finds only 4 of 29 fact classifications bound across six agent-commerce/wallet combinations, with the payee address unbound in all four that carry it. https://arxiv.org/abs/2612.03456
 
 ## Counter-evidence
 - Ledger's post itself says "Clear signing shows what the transaction asks for. It doesn't tell you what will happen when it runs."

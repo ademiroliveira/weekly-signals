@@ -2,10 +2,10 @@
 theme: Who carries the burden of keeping self-run custody safe?
 status: active
 first_seen: 2026-10-05
-last_seen: 2026-11-30
-weeks: 8
+last_seen: 2026-12-07
+weeks: 9
 ---
-**Thesis so far:** Running your own Lightning node means the operator, not a vendor, has to notice and apply each security fix, and eight reports across the archive carried a node or server release the operator had to apply, now spanning Eclair, Core Lightning, LND, LDK and BTCPay.
+**Thesis so far:** Running your own node means the operator, not a vendor, has to notice and apply each security fix, and nine reports across the archive carried a node or server release the operator had to apply; the burden now extends to privacy, since the node a user runs can itself reveal which addresses it tracks.
 
 ## Evidence
 - 2026-10-05 · 🟠 · Eclair Lightning Node Dual DoS Disclosure (fixed in v0.14.0) — two denial-of-service bugs reported in Optech #425. https://bitcoinops.org/en/newsletters/2026/10/02/
@@ -16,6 +16,8 @@ weeks: 8
 - 2026-11-09 · 🟠 · Core Lightning 26.06.10 security release; LND MPTCP mitigation that leaves the fix to the host kernel; BTCPay Server 2.4.7 (Optech #430). https://bitcoinops.org/en/newsletters/2026/11/06/
 - 2026-11-16 · 🔴 · LDK v0.2.8 and v0.1.14 security releases fix several funds-loss vulnerabilities for nodes with untrusted counterparties (also in Optech #431). https://github.com/lightningdevkit/rust-lightning/releases/tag/v0.2.8
 - 2026-11-30 · 🟠 · Core Lightning discloses a peer-triggered crash (on every restart in 25.05 and later) fixed in 26.06.8; LDK and LND merge penalty-transaction fixes (Optech #433). https://bitcoinops.org/en/newsletters/2026/11/27/
+- 2026-12-07 · 🔴 · Eclair 0.14.7 and 0.14.8 security releases fix splicing bugs a malicious peer could exploit; LDK #5741 merges a fund-loss fix for restarts with a stale ChannelManager (Optech #434). https://bitcoinops.org/en/newsletters/2026/12/04/
+- 2026-12-07 · 🟡 · A Bitcoin Core wallet-rebroadcast attack links a tracked address to the node's IP; the fixes are open PRs and the only switch, `-walletbroadcast=0`, also disables initial broadcast (Optech #434). https://bitcoinops.org/en/newsletters/2026/12/04/
 
 ## Counter-evidence
 - Optech #427 says mobile wallets using an Eclair LSP, such as Phoenix, are unaffected, so the burden falls only on people who run the node themselves.
